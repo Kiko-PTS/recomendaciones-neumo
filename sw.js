@@ -1,4 +1,4 @@
-const CACHE = 'neumo-hucsc-2026-12-17-b2449c';
+const CACHE = 'neumo-hucsc-2026-12-17-cc5689';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-180.png', './icon-32.png', './icon.svg'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
